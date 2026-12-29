@@ -1,39 +1,86 @@
 # Hi, I'm Shereen Shaban 👋
-**Computer Science Student | AI, ML & LLM Enthusiast | Cybersecurity Learner**
-Exploring Artificial Intelligence, Machine Learning, Generative AI, and Cybersecurity through practical projects and hands-on learning.
+
+### Computer Science Student | AI, ML & LLM Enthusiast | Cybersecurity Learner
+
+I'm a Computer Science student passionate about Artificial Intelligence, Machine Learning, Generative AI, and Cybersecurity.
+
+I enjoy building practical projects, exploring new technologies, and continuously developing my technical skills.
 
 ---
 
-### 🧠 AI, Machine Learning & Generative AI
-Interested in building intelligent systems, applying machine learning to real-world problems, and developing practical LLM-powered applications with structured outputs.
+## 🧠 01. AI, Machine Learning & Generative AI
 
-**Featured Projects:**
-- **AI Email Analyzer (LLM Project):** Built with Python, **Google Gemini API (`google-genai`)**, and **Pydantic** to extract structured JSON insights from emails, with environment management (`.env`) and **PostgreSQL** exploration for storing and querying results.
-- **EEG Depression Severity Classification**
-- **Telco Customer Churn Prediction**
-- **ML Project**
+Exploring intelligent systems, machine learning algorithms, and LLM-powered applications.
 
-**Focus Areas:** Python · Machine Learning · Data Science · Deep Learning · LLMs & Prompt Engineering · Structured Outputs · AI Agents (Roadmap)
+### Featured Projects
 
----
+| Project | Description |
+|---|---|
+| [AI Email Analyzer](https://github.com/shereenshaban/AI-Email-Analyzer) | LLM-powered email analysis using Google Gemini API and Pydantic |
+| [EEG Depression Classification](https://github.com/shereenshaban/EEG-Depression-Severity-Classification) | EEG-based depression severity classification using ML |
+| [Telco Customer Churn](https://github.com/shereenshaban/telco-churn-generalized-XGboost) | Customer churn prediction using Machine Learning |
+| [Fleet Partnership Prediction](https://github.com/shereenshaban/fleet-partnership-prediction-project) | Predictive modeling project |
+| [ML Project](https://github.com/shereenshaban/ML_Project) | Machine Learning experiments and applications |
 
-### 🛡️ Cybersecurity
-Building practical cybersecurity skills through hands-on labs, environment setup, and technical exercises.
+### Areas of Interest
 
-**Labs & Projects:**
-- **Cybersecurity Hands-On Labs** (Practical training & real-world scenarios)
-
-**Focus Areas:** Linux (Ubuntu / WSL 2) · Networking (Npcap) · Ethical Hacking · Cybersecurity Fundamentals
-
----
-
-### 🛠️ Technical Skills
-- **Programming:** Python
-- **AI, LLMs & Data:** Pandas, NumPy, Scikit-learn, Google GenAI API (`google-genai`), Pydantic
-- **Databases:** PostgreSQL (pgAdmin 4)
-- **Tools & Environments:** VS Code, Git, GitHub, Jupyter Notebook, Anaconda, Docker, Python Virtual/Env (`.env`)
-- **Systems:** Windows (PowerShell), Linux (Ubuntu via WSL 2)
+- Machine Learning & Deep Learning
+- Data Science & Data Analysis
+- Generative AI & Large Language Models
+- Prompt Engineering & Structured Outputs
+- AI Agents
 
 ---
 
-*Learning, building, and improving every day.*
+## 🛡️ 02. Cybersecurity
+
+Developing practical cybersecurity skills through hands-on labs, technical exercises, and security-focused projects.
+
+### Labs & Projects
+
+- [Cybersecurity Hands-On Labs](https://github.com/shereenshaban/Cybersecurity-Hands-On-Labs)
+
+### Learning Areas
+
+- Linux & Command Line
+- Computer Networking
+- Cybersecurity Fundamentals
+- Ethical Hacking
+- Security Labs & Practical Exercises
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+**Programming:** Python
+
+**AI & Data:** Pandas, NumPy, Scikit-learn
+
+**LLM Development:** Google Gemini API, Pydantic
+
+**Databases:** PostgreSQL
+
+**Development Tools:** VS Code, Git, GitHub, Jupyter Notebook
+
+**Environments:** Anaconda, Docker, Python Virtual Environments
+
+**Operating Systems:** Windows, Ubuntu (WSL 2)
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Machine Learning
+- Generative AI & LLM Applications
+- Cybersecurity & Networking
+- Practical Security Labs
+
+---
+
+## 🎯 My Goal
+
+To build strong foundations in Artificial Intelligence and Cybersecurity through continuous learning, practical implementation, and real-world projects.
+
+---
+
+*Learning. Building. Exploring. Improving.* 🚀
