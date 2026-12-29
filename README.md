@@ -16,7 +16,7 @@ Exploring intelligent systems, machine learning algorithms, and LLM-powered appl
 
 | Project | Description |
 |---|---|
-| [AI Email Analyzer](https://github.com/shereenshaban/AI-Email-Analyzer) | LLM-powered email analysis using Google Gemini API and Pydantic |
+| [AI Email Analyzer](https://github.com/shereenshaban/email-analyzer-gemini-pydantic) | LLM-powered email analysis using Google Gemini API and Pydantic |
 | [EEG Depression Classification](https://github.com/shereenshaban/EEG-Depression-Severity-Classification) | EEG-based depression severity classification using ML |
 | [Telco Customer Churn](https://github.com/shereenshaban/telco-churn-generalized-XGboost) | Customer churn prediction using Machine Learning |
 | [Fleet Partnership Prediction](https://github.com/shereenshaban/fleet-partnership-prediction-project) | Predictive modeling project |
